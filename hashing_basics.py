@@ -10,15 +10,26 @@ def findCount(arr, n):
 
 result = findCount(arr, 2)
 
-print(result)
+# print(result)
 
 
-def findCountVersion2(arr, n):
+def findCount2(arr):
     freq = {}
+    highEle = None
+    max_freq = 0
+    lowele = None
 
     for num in arr:
-        freq[num] = freq.get(num, 0 ) +1
-    return freq[n]
+        freq[num] = freq.get(num, 0) +1
+        if freq[num] > max_freq:
+            max_freq = freq[num]
+            highEle = num
+    return highEle
 
-result1 = findCountVersion2(arr, 2)
-print(result1)
+    
+    
+
+
+result2 = findCount2(arr)
+
+print(result2)
