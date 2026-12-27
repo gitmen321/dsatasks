@@ -1,15 +1,12 @@
 # print name 5 times
 
-n = 1
-name = "Raaz"
 
-def fn(n, name):
-    print(name);
-    
-    if n == 5:
+def print_name(i: int, n : int, name:str):
+    if i>n:
         return
-    n+=1
-    fn(n, name)
+    print(name)
+    
+    print_name(i+1, n, name)
+    
 
-
-fn(n, name)
+print_name(1, 5, "Raaz")
